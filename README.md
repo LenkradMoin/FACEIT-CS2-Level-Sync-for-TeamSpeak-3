@@ -17,3 +17,4 @@ To expand your knowledge and get support, we recommend visiting the following re
 
 This repository is protected under copyright law. Copyright &copy; TeamSpeak Systems GmbH. All rights reserved.
 # faceit-ts-plugin
+# FACEIT-CS2-Level-Sync-for-TeamSpeak-3
