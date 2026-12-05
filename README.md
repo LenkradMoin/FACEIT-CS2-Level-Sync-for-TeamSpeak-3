@@ -95,3 +95,15 @@ cp icon.png release/plugins/faceit_status/icon.png && \
 (cd release && /c/Windows/System32/tar.exe -a -cf ../faceit_status.zip package.ini icon.png plugins) && \
 mv faceit_status.zip faceit_status_v1.3.0.ts3_plugin
 ```
+
+---
+
+## Datenschutz / Privacy
+
+Um öffentliche Spielerstatistiken (Skill-Level & ELO) abzurufen, sendet das Plugin deinen hinterlegten FACEIT-Nicknamen per HTTPS an `https://himstedt-digital.com/api/faceit`, welche die offiziellen Daten über die FACEIT Data API abfragt. Es werden keine TeamSpeak-Serverdaten, IP-Adressen oder personenbezogenen Daten gespeichert.  
+Datenschutzerklärung: https://himstedt-digital.com/datenschutz
+
+---
+
+To retrieve public player statistics (skill level & ELO), this plugin sends your configured FACEIT nickname via HTTPS to `https://himstedt-digital.com/api/faceit`, which queries the official FACEIT Data API. No TeamSpeak server data, IP addresses, or personal identifiers are stored.  
+Privacy Policy: https://himstedt-digital.com/datenschutz
